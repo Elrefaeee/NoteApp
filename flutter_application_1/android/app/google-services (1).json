@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "755061288482",
+    "project_id": "flashchat-48919",
+    "storage_bucket": "flashchat-48919.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:755061288482:android:d025952c750f0b4084a47b",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYthCqgZaVy7oSwKSZeKNYEM2_5_hRmWM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
